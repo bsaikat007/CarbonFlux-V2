@@ -61,6 +61,4 @@ The project follows a modern client-server architecture:
 2. Upload a high-resolution RGB image of the target vegetation area.
 3. Initiate the analysis to generate heatmaps, cluster maps, and spectral histograms.
 
-## License
 
-Proprietary Software. All rights reserved.
